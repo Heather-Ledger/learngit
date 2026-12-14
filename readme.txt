@@ -5,3 +5,4 @@ Git tracks changes of files.
 Git could be used to create new branch.
 This is for testing of the conflict.
 Creating a new branch is quick and simple.
+This is a modify.
